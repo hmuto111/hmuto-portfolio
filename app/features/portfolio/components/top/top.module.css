@@ -1,0 +1,53 @@
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+
+.top h1 {
+  margin: 12px;
+}
+
+.top h2 {
+  margin: 0;
+}
+
+.icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 5%;
+}
+
+.icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 4rem;
+  width: 4rem;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 2px solid #ffffff;
+  overflow: hidden;
+}
+
+.icon img {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.iconX {
+  background-color: #000000;
+}
+
+.iconX img {
+  height: 65%;
+  width: 65%;
+}

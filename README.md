@@ -1,7 +1,10 @@
 # Welcome to React Router!
 
 A modern, production-ready template for building full-stack React applications using React Router.
-
+[![Github](/app/assets/react-icon.svg)](https://github.com/hmuto111)
+<a href="https://github.com/hmuto111">
+<img src="app/assets/react-icon.svg" alt="Github" width="24" height="24" />
+</a>
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
 
 ## Features
