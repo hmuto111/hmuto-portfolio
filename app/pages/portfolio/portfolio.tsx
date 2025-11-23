@@ -1,76 +1,14 @@
 import { useState } from "react";
-import { Editor } from "../../features/portfolio/components/editor/editor";
+import { Editor } from "@/features/portfolio/components/editor/editor";
+import { About } from "@/features/portfolio/components/about/about";
 import styles from "./portfolio.module.css";
-import react_logo from "../../assets/react-icon.svg";
-import ts_logo from "../../assets/typescript-icon.svg";
-import css_logo from "../../assets/css-icon.svg";
-import md_logo from "../../assets/markdown-icon.svg";
+import { fileContents } from "@/data/file-contents";
+import py_logo from "@/assets/python-icon.svg";
+import ts_logo from "@/assets/typescript-icon.svg";
+import java_logo from "@/assets/java-icon.svg";
+import md_logo from "@/assets/markdown-icon.svg";
 
 export const Portfolio = () => {
-  const fileContents: Record<string, React.ReactNode[]> = {
-    "hmuto.md": [
-      <span style={{ color: "#3794FF", fontWeight: "bold" }}># hmuto 💩</span>,
-      <span style={{ color: "#3794FF", fontWeight: "bold" }}>
-        ## ancient assassin engineer
-      </span>,
-      <span style={{ color: "#3794FF", fontWeight: "bold" }}>
-        ### Just a student engineer who loves coding.
-      </span>,
-      <br />,
-      <span>
-        [![<span style={{ color: "#D9826F" }}>Github</span>
-        ](github-logo.svg)](
-        <a
-          style={{ color: "#ffffff", borderBottomColor: "#ffffff" }}
-          href="https://github.com/hmuto111"
-        >
-          https://github.com/hmuto111
-        </a>
-        )
-      </span>,
-      <span>
-        [![<span style={{ color: "#D9826F" }}>Qiita</span>
-        ](qiita-logo.svg)](
-        <a
-          style={{ color: "#ffffff", borderBottomColor: "#ffffff" }}
-          href="https://qiita.com/hmuto111"
-        >
-          https://qiita.com/hmuto111
-        </a>
-        )
-      </span>,
-      <span>
-        [![<span style={{ color: "#D9826F" }}>X</span>
-        ](x-logo.svg)](
-        <a
-          style={{ color: "#ffffff", borderBottomColor: "#ffffff" }}
-          href="https://x.com/"
-        >
-          https://x.com/hmuto111
-        </a>
-        )
-      </span>,
-    ],
-    "about.tsx": [
-      'import styles from "./about.module.css";',
-      "",
-      "export const about = () => {",
-      "  return <div>about</div>;",
-      "};",
-    ],
-    "works.module.css": [
-      ".hero {",
-      "  position: relative;",
-      "  height: 100vh;",
-      "}",
-    ],
-    "skils.ts": [
-      'import { type RouteConfig, index } from "@react-router/dev/skils";',
-      "",
-      'export default [index("skils/portfolio.tsx")] satisfies RouteConfig;',
-    ],
-  };
-
   const [activeFile, setActiveFile] = useState<string>("preview hmuto.md");
 
   const files = [
@@ -89,17 +27,17 @@ export const Portfolio = () => {
       iconBg: "#ffffff",
     },
     {
-      name: "about.tsx",
-      icon: react_logo,
+      name: "about.py",
+      icon: py_logo,
       status: "U" as const,
-      active: activeFile === "about.tsx",
+      active: activeFile === "about.py",
     },
     {
-      name: "works.module.css",
-      icon: css_logo,
+      name: "works.java",
+      icon: java_logo,
       status: "U" as const,
       color: "#e7b43e",
-      active: activeFile === "works.module.css",
+      active: activeFile === "works.java",
     },
     {
       name: "skils.ts",
@@ -119,6 +57,11 @@ export const Portfolio = () => {
             codeLines={fileContents[activeFile] || []}
             onFileClick={setActiveFile}
           />
+        </section>
+      </div>
+      <div id="about.py" className={styles.about}>
+        <section className={styles.about_section}>
+          <About />
         </section>
       </div>
     </main>

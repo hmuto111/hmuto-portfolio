@@ -25,6 +25,13 @@ export const Editor = ({
   startLine = 1,
   onFileClick,
 }: EditorProps) => {
+  const handleScroll = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <div className={styles.editor_container}>
       <div className={styles.files}>
@@ -64,6 +71,11 @@ export const Editor = ({
           <Top />
         ) : (
           <>
+            <div className={styles.run}>
+              <button onClick={() => handleScroll(activeFile)}>{">"}</button>
+              <div className={styles.run_bubble}>run</div>
+            </div>
+
             <div className={styles.breadcrumbs}></div>
             <div className={styles.codespace}>
               <div className={styles.line_number}>

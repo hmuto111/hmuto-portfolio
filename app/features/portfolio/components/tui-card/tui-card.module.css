@@ -1,0 +1,82 @@
+.container {
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  background-color: transparent;
+  color: #cccccc;
+  width: 100%;
+  max-width: 400px;
+  max-height: 450px;
+  line-height: 1.5;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.body_row {
+  display: flex;
+  align-items: stretch;
+}
+
+.vline {
+  padding: 0;
+  margin: 0 3.6px;
+  opacity: 0.8;
+  user-select: none;
+  border: none;
+  width: 1.33px;
+  background-image: linear-gradient(to bottom, #cccccc 80%, transparent 80%);
+  background-size: 100% 20px;
+  background-repeat: no-repeat round;
+}
+
+.hline {
+  flex-grow: 1;
+  background-color: currentColor;
+  user-select: none;
+  opacity: 0.7;
+  position: relative;
+  border: 0.5px solid #cccccc;
+}
+
+.title {
+  padding: 0 8px;
+  font-weight: bold;
+  color: #61dafb;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 150px;
+}
+
+.image_placeholder {
+  color: #666;
+  border: 1px dashed #444;
+  padding: 20px;
+}
+
+.details {
+  flex-grow: 1;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+}
+
+.detail_row {
+  display: flex;
+  margin-bottom: 4px;
+}
+
+.label {
+  color: #9cdcfe;
+  margin-right: 8px;
+}
+
+.value {
+  color: #ce9178;
+}
